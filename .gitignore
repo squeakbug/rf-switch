@@ -1,0 +1,8 @@
+#hw
+pcb/rf-switch-backups/
+
+# sw
+src/build/
+src/sdkconfig
+src/sdkconfig.old
+3rdparty/

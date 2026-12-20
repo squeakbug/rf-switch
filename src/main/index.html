@@ -1,0 +1,23 @@
+<!-- Yea, i can embed js and css to reduce requests count -->
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RF Switch</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <h1>RF Switch (ESP12F)</h1>
+    <p>
+      Control relays on D1-D8. UART: send 1-8 to toggle, 0 all off, ? status.
+    </p>
+    <div id="rows"></div>
+    <div style="margin-top: 12px">
+      <button onclick="allOff()">All OFF</button>
+      <button onclick="refresh()">Refresh</button>
+    </div>
+    <div id="msg"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

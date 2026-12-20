@@ -1,0 +1,311 @@
+%PDF-1.5
+%€‚ƒ
+5 0 obj
+<< /Length 6 0 R /Filter /FlateDecode >>
+stream
+xÚV]ÎÜ |ßSp"~6'¨ÔÇöQ[©ê¾|/½~‡€!!›O«Õ*±±Ç3‰MpÖ9ÆÕß¼İÆ›oøÿi+æãw¿ùşÕˆ”)›ËÚ£b¸X";uJ!“M&%rÑ²‰>q¶Ş|ñ„J¸ùøi~=¼©? ´ ¼ãaëb­’9R°É—,(å(%›ŠKÉ›'Ö
+
+¹BËÚßÇ¨',J%³%ÖiÅ:­½Æ:?‹œ$d+&—®O3=¢Í°+d…ğ´röäqU{ƒO°>ÏA)ïaØ­Æ6=^Jùa}Tèö69h„rlù‹†íåÛËQzä¨tx:ÏXJ±4uçhÃQ)EâÃ:‰ìë=ØC§zÏ–­}ªÔú¡üZöÂÿµÊÑHà’‚ÏµòÓLzÇööH"Z=Eôİşîš½—½N \{»5X›_
+Uöšï%íú´B··ÉaDt†Š°h¸QÊ¥|RÊ‹R¾(•E©œ”ÊE©,JeQÊ¥¼(åE)¿£4{ï0áîÀ‚+:wxàC^öµëø§á¯Ä`¦6zË§â¡qFp{„"¨İjlwT»[¨äZkÔèö6YŒe©gwsêØaÖj‡§sÁ‡©$b00­·¨7#Ø¹=BóÕZ‡§3UU¢5¦ÖÆa¬+CÍ?kø|Vë&Q÷“9«”f=I¡Ú0µú,©=§uDôij÷ÛÁÃ¾rØ’ë¾2jt{ÎëŒPŞaÑñù¼Ôò¢–µ|Q+‹ZYÔÊE­,jeQËµ¼¨åE-¿¥V°©àÓKúÓ¨Myß$âëÒ¾v¬\ÏjWÖñA¨ùj7üíèA&ZÎÚ‘ÊA×;ß}dÿZ!#§‘zĞÉ	gÁ±çzĞ‘:R¿èØıœÃ)&8â@wÛø‹ğ9t–…É…w°NñÏ3ç7M½M¼ïõÍ‡zæÖi­íä^¤p¾ã¸$[L}ş»ªÔq×ØAp–í_zÆæ$îW•gkRˆ¬Û:wX{‹ì`úîc¢«ÆÛ:ë?¨®J
+endstream
+endobj
+6 0 obj
+817
+endobj
+12 0 obj
+[7 0 R 8 0 R 9 0 R 10 0 R 11 0 R]
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 1 0 R
+/Resources <<
+    /ProcSet [/PDF /Text /ImageC /ImageB]
+    /Font 2 0 R
+    /XObject 3 0 R >>
+/MediaBox [0 0 841.896 595.296]
+/Contents 5 0 R
+/Annots 12 0 R>>
+endobj
+14 0 obj
+<</S /GoTo /D [13 0 R /Fit]
+>>
+endobj
+17 0 obj
+<</S /GoTo /D [13 0 R /FitR 441 397 571 296]
+>>
+endobj
+19 0 obj
+<</S /GoTo /D [13 0 R /FitR 448 393 489 355]
+>>
+endobj
+21 0 obj
+<</S /GoTo /D [13 0 R /FitR 367 393 437 357]
+>>
+endobj
+23 0 obj
+<</S /GoTo /D [13 0 R /FitR 429 344 469 307]
+>>
+endobj
+25 0 obj
+<</S /GoTo /D [13 0 R /FitR 367 341 437 304]
+>>
+endobj
+2 0 obj
+<<
+>>
+endobj
+3 0 obj
+<<
+
+>>
+endobj
+7 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [474.307 326.784 539.079 367.461]
+/Border [16 16 0]
+/A << /Type /Action /S /JavaScript /JS (ShM\([
+["Reference designator = J1"],
+["Value = USB_A"],
+["Footprint = USB_A_CNCTech_1001-011-01101_Horizontal"],
+["Description = USB Type A connector"],
+]\);) >>
+>>
+endobj
+8 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [459 370.579 479.268 379.225]
+/Border [16 16 0]
+/A << /Type /Action /S /JavaScript /JS (ShM\([
+["Reference designator = C1"],
+["Value = 100n"],
+["Footprint = C_Disc_D5.0mm_W2.5mm_P5.00mm"],
+["Description = Unpolarized capacitor"],
+["KiLib_Generator = capacitor/THT/other"],
+]\);) >>
+>>
+endobj
+9 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [385.072 371.288 419.967 379.934]
+/Border [16 16 0]
+/A << /Type /Action /S /JavaScript /JS (ShM\([
+["Reference designator = R1"],
+["Value = 2k2"],
+["Footprint = R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"],
+["Description = Resistor"],
+["KiLib_Generator = resistor/THT"],
+]\);) >>
+>>
+endobj
+10 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [439.157 321.682 459.425 330.327]
+/Border [16 16 0]
+/A << /Type /Action /S /JavaScript /JS (ShM\([
+["Reference designator = C2"],
+["Value = 100n"],
+["Footprint = C_Disc_D5.0mm_W2.5mm_P5.00mm"],
+["Description = Unpolarized capacitor"],
+["KiLib_Generator = capacitor/THT/other"],
+]\);) >>
+>>
+endobj
+11 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [385.072 318.847 419.967 327.493]
+/Border [16 16 0]
+/A << /Type /Action /S /JavaScript /JS (ShM\([
+["Reference designator = R2"],
+["Value = 2k2"],
+["Footprint = R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"],
+["Description = Resistor"],
+["KiLib_Generator = resistor/THT"],
+]\);) >>
+>>
+endobj
+4 0 obj
+<< /JavaScript
+ << /Names
+    [ (JSInit) << /Type /Action /S /JavaScript /JS (
+function ShM\(aEntries\) {
+    var aParams = [];
+    for \(var i = 0; i < aEntries.length; ++i\) {
+        aParams.push\({
+            cName: aEntries[i][0],
+            cReturn: aEntries[i].length > 1 ? aEntries[i][1] : ''
+        }\)
+    }
+
+    var cChoice = app.popUpMenuEx.apply\(app, aParams\);
+    if \(cChoice == null || cChoice == ''\) return;
+
+    if \(cChoice.substring\(0, 1\) == '#'\) {
+        this.pageNum = parseInt\(cChoice.slice\(1\)\);
+        return;
+    }
+
+    // Fallback: some viewers return cName instead of cReturn
+    var url = cChoice;
+    if \(url.substring\(0, 4\) != 'http' && url.substring\(0, 4\) != 'file'\) {
+        var idx = url.indexOf\('http'\);
+        if \(idx < 0\) idx = url.indexOf\('file:'\);
+        if \(idx >= 0\) url = url.substring\(idx\);
+        else return;
+    }
+
+    if \(url.substring\(0, 8\) == 'file:///'\) app.openDoc\(url.substring\(7\)\);
+    else if \(url.substring\(0, 7\) == 'file://'\) app.openDoc\('//' + url.substring\(7\)\);
+    else app.launchURL\(url\);
+}
+) >> ]
+ >>
+>>
+endobj
+1 0 obj
+<<
+/Type /Pages
+/Kids [
+13 0 R
+]
+/Count 1
+>>
+endobj
+27 0 obj
+<<
+/Producer (KiCad PDF)
+/CreationDate (D:2026:12:25:18:27:51)
+/Creator (PCBNEW)
+/Title (cw-key-usb-adapter-B_Cu.pdf)
+/Author ()
+/Subject ()
+>>
+endobj
+20 0 obj
+<<
+/Title (C1)
+/Parent 16 0 R
+/Next 24 0 R
+/A 19 0 R
+>>
+endobj
+24 0 obj
+<<
+/Title (C2)
+/Parent 16 0 R
+/Next 18 0 R
+/Prev 20 0 R
+/A 23 0 R
+>>
+endobj
+18 0 obj
+<<
+/Title (J1)
+/Parent 16 0 R
+/Next 22 0 R
+/Prev 24 0 R
+/A 17 0 R
+>>
+endobj
+22 0 obj
+<<
+/Title (R1)
+/Parent 16 0 R
+/Next 26 0 R
+/Prev 18 0 R
+/A 21 0 R
+>>
+endobj
+26 0 obj
+<<
+/Title (R2)
+/Parent 16 0 R
+/Prev 22 0 R
+/A 25 0 R
+>>
+endobj
+16 0 obj
+<<
+/Title (Footprints)
+/Parent 15 0 R
+/Count -5
+/First 20 0 R
+/Last 26 0 R
+/A 14 0 R
+>>
+endobj
+15 0 obj
+<<
+/Title (B.Cu \(Page 2\))
+/Parent 28 0 R
+/Count -1
+/First 16 0 R
+/Last 16 0 R
+/A 14 0 R
+>>
+endobj
+28 0 obj
+<< /Type /Outlines
+   /Count 7
+   /First 15 0 R
+   /Last 15 0 R
+>>
+endobj
+29 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/Version /1.5
+/PageMode /UseOutlines
+/Outlines 28 0 R
+/Names 4 0 R
+/PageLayout /SinglePage
+>>
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000004397 00000 n 
+0000001546 00000 n 
+0000001567 00000 n 
+0000003265 00000 n 
+0000000015 00000 n 
+0000000906 00000 n 
+0000001589 00000 n 
+0000001899 00000 n 
+0000002237 00000 n 
+0000002579 00000 n 
+0000002922 00000 n 
+0000000925 00000 n 
+0000000975 00000 n 
+0000001179 00000 n 
+0000005120 00000 n 
+0000005016 00000 n 
+0000001226 00000 n 
+0000004774 00000 n 
+0000001290 00000 n 
+0000004617 00000 n 
+0000001354 00000 n 
+0000004859 00000 n 
+0000001418 00000 n 
+0000004689 00000 n 
+0000001482 00000 n 
+0000004944 00000 n 
+0000004457 00000 n 
+0000005229 00000 n 
+0000005312 00000 n 
+trailer
+<< /Size 30 /Root 29 0 R /Info 27 0 R >>
+startxref
+5453
+%%EOF

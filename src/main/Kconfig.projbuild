@@ -1,0 +1,15 @@
+menu "RF Switch Configuration"
+
+config WIFI_SSID
+    string "WiFi SSID"
+    default "rf-switch-ap"
+
+config WIFI_PASSWORD
+    string "WiFi Password"
+    default "rfswitch1234"
+
+config WIFI_AP_MODE
+    bool "Start as WiFi access point"
+    default y
+
+endmenu
